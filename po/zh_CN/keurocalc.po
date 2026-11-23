@@ -20,12 +20,12 @@ msgstr ""
 #. i18n: file: ../currencies/currencies.xml
 #, kde-format
 msgid "United Arab Emirates dirham"
-msgstr ""
+msgstr "阿联酋迪拉姆"
 
 #. i18n: file: ../currencies/currencies.xml
 #, kde-format
 msgid "Netherlands Antilles guilder"
-msgstr ""
+msgstr "荷属安的列斯盾"
 
 #. i18n: file: ../currencies/currencies.xml
 #, kde-format
@@ -35,27 +35,27 @@ msgstr ""
 #. i18n: file: ../currencies/currencies.xml
 #, kde-format
 msgid "Argentina peso"
-msgstr ""
+msgstr "阿根廷比索"
 
 #. i18n: file: ../currencies/currencies.xml
 #, kde-format
 msgid "Austrian schilling"
-msgstr ""
+msgstr "奥地利先令"
 
 #. i18n: file: ../currencies/currencies.xml
 #, kde-format
 msgid "Australian dollar"
-msgstr ""
+msgstr "澳元"
 
 #. i18n: file: ../currencies/currencies.xml
 #, kde-format
 msgid "Barbados dollar"
-msgstr ""
+msgstr "巴巴多斯元"
 
 #. i18n: file: ../currencies/currencies.xml
 #, kde-format
 msgid "Belgian franc"
-msgstr ""
+msgstr "比利时法郎"
 
 #. i18n: file: ../currencies/currencies.xml
 #, kde-format
@@ -65,42 +65,42 @@ msgstr ""
 #. i18n: file: ../currencies/currencies.xml
 #, kde-format
 msgid "Bahrain dinar"
-msgstr ""
+msgstr "巴林第纳尔"
 
 #. i18n: file: ../currencies/currencies.xml
 #, kde-format
 msgid "Bermuda dollar"
-msgstr ""
+msgstr "百慕大元"
 
 #. i18n: file: ../currencies/currencies.xml
 #, kde-format
 msgid "Brunei dollar"
-msgstr ""
+msgstr "文莱元"
 
 #. i18n: file: ../currencies/currencies.xml
 #, kde-format
 msgid "Brazilian real"
-msgstr ""
+msgstr "巴西雷亚尔"
 
 #. i18n: file: ../currencies/currencies.xml
 #, kde-format
 msgid "Bahamas dollar"
-msgstr ""
+msgstr "巴哈马元"
 
 #. i18n: file: ../currencies/currencies.xml
 #, kde-format
 msgid "Canadian dollar"
-msgstr ""
+msgstr "加元"
 
 #. i18n: file: ../currencies/currencies.xml
 #, kde-format
 msgid "Swiss franc"
-msgstr ""
+msgstr "瑞士法郎"
 
 #. i18n: file: ../currencies/currencies.xml
 #, kde-format
 msgid "Chile peso"
-msgstr ""
+msgstr "智利比索"
 
 #. i18n: file: ../currencies/currencies.xml
 #, kde-format
@@ -110,32 +110,32 @@ msgstr "人民币"
 #. i18n: file: ../currencies/currencies.xml
 #, kde-format
 msgid "Cape Verde escudo"
-msgstr ""
+msgstr "佛得角埃斯库多"
 
 #. i18n: file: ../currencies/currencies.xml
 #, kde-format
 msgid "Cyprus pound"
-msgstr ""
+msgstr "塞浦路斯镑"
 
 #. i18n: file: ../currencies/currencies.xml
 #, kde-format
 msgid "Czech koruna"
-msgstr ""
+msgstr "捷克克朗"
 
 #. i18n: file: ../currencies/currencies.xml
 #, kde-format
 msgid "German deutschmark"
-msgstr ""
+msgstr "德国马克"
 
 #. i18n: file: ../currencies/currencies.xml
 #, kde-format
 msgid "Danish krone"
-msgstr ""
+msgstr "丹麦克朗"
 
 #. i18n: file: ../currencies/currencies.xml
 #, kde-format
 msgid "Dominican Republic peso"
-msgstr ""
+msgstr "多米尼加共和国比索"
 
 #. i18n: file: ../currencies/currencies.xml
 #, kde-format
@@ -145,7 +145,7 @@ msgstr ""
 #. i18n: file: ../currencies/currencies.xml
 #, kde-format
 msgid "Egypt pound"
-msgstr ""
+msgstr "埃及镑"
 
 #. i18n: file: ../currencies/currencies.xml
 #, kde-format
@@ -155,7 +155,7 @@ msgstr ""
 #. i18n: file: ../currencies/currencies.xml
 #, kde-format
 msgid "EU euro"
-msgstr ""
+msgstr "欧元"
 
 #. i18n: file: ../currencies/currencies.xml
 #, kde-format
@@ -165,27 +165,27 @@ msgstr ""
 #. i18n: file: ../currencies/currencies.xml
 #, kde-format
 msgid "Fiji dollar"
-msgstr ""
+msgstr "斐济元"
 
 #. i18n: file: ../currencies/currencies.xml
 #, kde-format
 msgid "French franc"
-msgstr ""
+msgstr "法国法郎"
 
 #. i18n: file: ../currencies/currencies.xml
 #, kde-format
 msgid "Great Britain pound"
-msgstr ""
+msgstr "英镑"
 
 #. i18n: file: ../currencies/currencies.xml
 #, kde-format
 msgid "Greek drachma"
-msgstr ""
+msgstr "希腊德拉克马"
 
 #. i18n: file: ../currencies/currencies.xml
 #, kde-format
 msgid "Guyana dollar"
-msgstr ""
+msgstr "圭亚那元"
 
 #. i18n: file: ../currencies/currencies.xml
 #, kde-format
@@ -215,12 +215,12 @@ msgstr ""
 #. i18n: file: ../currencies/currencies.xml
 #, kde-format
 msgid "Israel new shekel"
-msgstr ""
+msgstr "以色列新谢克尔"
 
 #. i18n: file: ../currencies/currencies.xml
 #, kde-format
 msgid "Indian rupee"
-msgstr ""
+msgstr "印度卢比"
 
 #. i18n: file: ../currencies/currencies.xml
 #, kde-format
@@ -240,17 +240,17 @@ msgstr "意大利里拉"
 #. i18n: file: ../currencies/currencies.xml
 #, kde-format
 msgid "Jamaica dollar"
-msgstr ""
+msgstr "牙买加元"
 
 #. i18n: file: ../currencies/currencies.xml
 #, kde-format
 msgid "Japanese yen"
-msgstr ""
+msgstr "日元"
 
 #. i18n: file: ../currencies/currencies.xml
 #, kde-format
 msgid "Kenya schilling"
-msgstr ""
+msgstr "肯尼亚先令"
 
 #. i18n: file: ../currencies/currencies.xml
 #, kde-format
@@ -260,17 +260,17 @@ msgstr ""
 #. i18n: file: ../currencies/currencies.xml
 #, kde-format
 msgid "South Korean won"
-msgstr ""
+msgstr "韩元"
 
 #. i18n: file: ../currencies/currencies.xml
 #, kde-format
 msgid "Kuwait dinar"
-msgstr ""
+msgstr "科威特第纳尔"
 
 #. i18n: file: ../currencies/currencies.xml
 #, kde-format
 msgid "Cayman Islands dollar"
-msgstr ""
+msgstr "开曼群岛元"
 
 #. i18n: file: ../currencies/currencies.xml
 #, kde-format
@@ -280,7 +280,7 @@ msgstr ""
 #. i18n: file: ../currencies/currencies.xml
 #, kde-format
 msgid "Sri Lankan rupee"
-msgstr ""
+msgstr "斯里兰卡卢比"
 
 #. i18n: file: ../currencies/currencies.xml
 #, kde-format
@@ -290,7 +290,7 @@ msgstr ""
 #. i18n: file: ../currencies/currencies.xml
 #, kde-format
 msgid "Luxembourg franc"
-msgstr ""
+msgstr "卢森堡法郎"
 
 #. i18n: file: ../currencies/currencies.xml
 #, kde-format
@@ -305,17 +305,17 @@ msgstr "摩洛哥迪拉姆"
 #. i18n: file: ../currencies/currencies.xml
 #, kde-format
 msgid "Macau pataca"
-msgstr ""
+msgstr "澳门元"
 
 #. i18n: file: ../currencies/currencies.xml
 #, kde-format
 msgid "Maltese lira"
-msgstr "马耳他里拉;Maltese lira"
+msgstr "马耳他里拉"
 
 #. i18n: file: ../currencies/currencies.xml
 #, kde-format
 msgid "Mexican peso"
-msgstr ""
+msgstr "墨西哥比索"
 
 #. i18n: file: ../currencies/currencies.xml
 #, kde-format
@@ -335,17 +335,17 @@ msgstr ""
 #. i18n: file: ../currencies/currencies.xml
 #, kde-format
 msgid "Norvegian krone"
-msgstr ""
+msgstr "挪威克朗"
 
 #. i18n: file: ../currencies/currencies.xml
 #, kde-format
 msgid "New Zealand dollar"
-msgstr ""
+msgstr "新西兰元"
 
 #. i18n: file: ../currencies/currencies.xml
 #, kde-format
 msgid "Oman rial"
-msgstr ""
+msgstr "阿曼里亚尔"
 
 #. i18n: file: ../currencies/currencies.xml
 #, kde-format
@@ -360,7 +360,7 @@ msgstr ""
 #. i18n: file: ../currencies/currencies.xml
 #, kde-format
 msgid "Philippine peso"
-msgstr ""
+msgstr "菲律宾比索"
 
 #. i18n: file: ../currencies/currencies.xml
 #, kde-format
@@ -375,12 +375,12 @@ msgstr ""
 #. i18n: file: ../currencies/currencies.xml
 #, kde-format
 msgid "Portuguese escudo"
-msgstr ""
+msgstr "葡萄牙埃斯库多"
 
 #. i18n: file: ../currencies/currencies.xml
 #, kde-format
 msgid "Qatar rial"
-msgstr ""
+msgstr "卡塔尔里亚尔"
 
 #. i18n: file: ../currencies/currencies.xml
 #, kde-format
@@ -390,27 +390,27 @@ msgstr ""
 #. i18n: file: ../currencies/currencies.xml
 #, kde-format
 msgid "Serbian dinar"
-msgstr ""
+msgstr "塞尔维亚第纳尔"
 
 #. i18n: file: ../currencies/currencies.xml
 #, kde-format
 msgid "Russian rouble"
-msgstr ""
+msgstr "俄罗斯卢布"
 
 #. i18n: file: ../currencies/currencies.xml
 #, kde-format
 msgid "Saudi Arabia riyal"
-msgstr ""
+msgstr "沙特阿拉伯里亚尔"
 
 #. i18n: file: ../currencies/currencies.xml
 #, kde-format
 msgid "Swedish krona"
-msgstr ""
+msgstr "瑞典克朗"
 
 #. i18n: file: ../currencies/currencies.xml
 #, kde-format
 msgid "Singapore dollar"
-msgstr ""
+msgstr "新加坡元"
 
 #. i18n: file: ../currencies/currencies.xml
 #, kde-format
@@ -430,17 +430,17 @@ msgstr ""
 #. i18n: file: ../currencies/currencies.xml
 #, kde-format
 msgid "Syrian pound"
-msgstr ""
+msgstr "叙利亚镑"
 
 #. i18n: file: ../currencies/currencies.xml
 #, kde-format
 msgid "Thai baht"
-msgstr ""
+msgstr "泰国铢"
 
 #. i18n: file: ../currencies/currencies.xml
 #, kde-format
 msgid "Turkish new lira"
-msgstr ""
+msgstr "土耳其新里拉"
 
 #. i18n: file: ../currencies/currencies.xml
 #, kde-format
@@ -460,7 +460,7 @@ msgstr ""
 #. i18n: file: ../currencies/currencies.xml
 #, kde-format
 msgid "US dollar"
-msgstr ""
+msgstr "美元"
 
 #. i18n: file: ../currencies/currencies.xml
 #, kde-format
@@ -470,27 +470,27 @@ msgstr ""
 #. i18n: file: ../currencies/currencies.xml
 #, kde-format
 msgid "Vietnam dong"
-msgstr ""
+msgstr "越南盾"
 
 #. i18n: file: ../currencies/currencies.xml
 #, kde-format
 msgid "Central African CFA franc"
-msgstr ""
+msgstr "中非法郎"
 
 #. i18n: file: ../currencies/currencies.xml
 #, kde-format
 msgid "East Caribbean dollar"
-msgstr ""
+msgstr "东加勒比元"
 
 #. i18n: file: ../currencies/currencies.xml
 #, kde-format
 msgid "West African CFA franc"
-msgstr ""
+msgstr "西非法郎"
 
 #. i18n: file: ../currencies/currencies.xml
 #, kde-format
 msgid "Yemen rial"
-msgstr ""
+msgstr "也门里亚尔"
 
 #. i18n: file: ../currencies/currencies.xml
 #, kde-format
@@ -501,7 +501,7 @@ msgstr "南非兰特"
 #: calculator.ui:14
 #, kde-format
 msgid "Currency Calculator"
-msgstr ""
+msgstr "货币计算器"
 
 #. i18n: ectx: property (title), widget (QGroupBox, GroupBox4)
 #: calculator.ui:241
@@ -519,7 +519,7 @@ msgstr "结果"
 #: calculator.ui:1930
 #, kde-format
 msgid "Correct last input digit"
-msgstr ""
+msgstr "更正最后输入的数字"
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, ReferenceButton)
 #: calculator.ui:1968
@@ -531,19 +531,19 @@ msgstr ""
 #: calculator.ui:1990
 #, kde-format
 msgid "Divide"
-msgstr "拆分"
+msgstr "除"
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, MInputButton)
 #: calculator.ui:2012
 #, kde-format
 msgid "Store in memory"
-msgstr ""
+msgstr "存储到记忆"
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, ResetButton)
 #: calculator.ui:2050
 #, kde-format
 msgid "Reset both input, result and memory"
-msgstr ""
+msgstr "清除输入、结果和记忆"
 
 #. i18n: ectx: property (text), widget (QPushButton, ResetButton)
 #: calculator.ui:2053
@@ -561,7 +561,7 @@ msgstr ""
 #: calculator.ui:2157
 #, kde-format
 msgid "Multiply"
-msgstr "乘法运算 (正片叠底)"
+msgstr "乘"
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, MRecallButton)
 #: calculator.ui:2182
@@ -573,7 +573,7 @@ msgstr ""
 #: calculator.ui:2204
 #, kde-format
 msgid "Display about box"
-msgstr ""
+msgstr "显示关于窗口"
 
 #. i18n: ectx: property (text), widget (QPushButton, AboutButton)
 #: calculator.ui:2207
@@ -592,13 +592,13 @@ msgstr ""
 #, kde-format
 msgctxt "Enter button"
 msgid "Enter"
-msgstr "Enter"
+msgstr "输入"
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, MinusButton)
 #: calculator.ui:2314
 #, kde-format
 msgid "Subtract"
-msgstr "减去"
+msgstr "减"
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, MMinusButton)
 #: calculator.ui:2339
@@ -610,13 +610,13 @@ msgstr "从记忆中减去"
 #: calculator.ui:2361
 #, kde-format
 msgid "Display help pages"
-msgstr ""
+msgstr "显示帮助页面"
 
 #. i18n: ectx: property (text), widget (QPushButton, HelpButton)
 #: calculator.ui:2364
 #, kde-format
 msgid "&Help..."
-msgstr "&帮助..."
+msgstr "帮助(&H)..."
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, PercentButton)
 #: calculator.ui:2421
@@ -646,13 +646,13 @@ msgstr "加入记忆"
 #: calculator.ui:2515
 #, kde-format
 msgid "Configure KEuroCalc"
-msgstr ""
+msgstr "配置 KEuroCalc"
 
 #. i18n: ectx: property (text), widget (QPushButton, SettingsButton)
 #: calculator.ui:2518
 #, kde-format
 msgid "&Settings..."
-msgstr "&设置..."
+msgstr "设置(&S)..."
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, CurrencyList)
 #: calculator.ui:2531
@@ -663,7 +663,7 @@ msgstr "货币"
 #: keurocalc.cpp:75
 #, kde-format
 msgid "Cannot load currencies.xml"
-msgstr ""
+msgstr "无法加载 currencies.xml"
 
 #: keurocalc.cpp:1009
 #, kde-format
@@ -698,17 +698,17 @@ msgstr ""
 #: keurocalc.cpp:1033
 #, kde-format
 msgid "No rounding"
-msgstr ""
+msgstr "无舍入"
 
 #: keurocalc.cpp:1107
 #, kde-format
 msgid "Not loaded"
-msgstr ""
+msgstr "未加载"
 
 #: main.cpp:33
 #, kde-format
 msgid "(c) 2001-2022, the KEuroCalc developers"
-msgstr ""
+msgstr "(c) 2001-2022, KEuroCalc 开发者"
 
 #: main.cpp:34
 #, kde-format
@@ -718,7 +718,7 @@ msgstr ""
 #: main.cpp:35
 #, kde-format
 msgid "KEuroCalc"
-msgstr ""
+msgstr "KEuroCalc"
 
 #: main.cpp:36
 #, kde-format
@@ -740,27 +740,27 @@ msgstr "Éric Bischoff"
 #: main.cpp:38
 #, kde-format
 msgid "Design and implementation"
-msgstr ""
+msgstr "设计与实现"
 
 #: main.cpp:39
 #, kde-format
 msgid "Gil Gross"
-msgstr ""
+msgstr "Gil Gross"
 
 #: main.cpp:39
 #, kde-format
 msgid "Additional functionality"
-msgstr ""
+msgstr "附加功能"
 
 #: main.cpp:40
 #, kde-format
 msgid "Melchior Franz"
-msgstr ""
+msgstr "Melchior Franz"
 
 #: main.cpp:40
 #, kde-format
 msgid "Design and testing"
-msgstr ""
+msgstr "设计与测试"
 
 #: main.cpp:41
 #, kde-format
@@ -770,7 +770,7 @@ msgstr "Bas Willems"
 #: main.cpp:41
 #, kde-format
 msgid "Graphical artwork"
-msgstr ""
+msgstr "美工"
 
 #: main.cpp:43
 #, kde-format
@@ -800,13 +800,13 @@ msgstr "界面外观"
 #: settingsdialog.ui:35
 #, kde-format
 msgid "Display color"
-msgstr ""
+msgstr "显示颜色"
 
 #. i18n: ectx: property (text), widget (QLabel, displayColorResult)
 #: settingsdialog.ui:510
 #, kde-format
 msgid "215.06 €"
-msgstr ""
+msgstr "215.06 €"
 
 #. i18n: ectx: property (text), widget (QPushButton, qPushButtonDisplayColor)
 #: settingsdialog.ui:526
@@ -818,13 +818,13 @@ msgstr "更改(&H)..."
 #: settingsdialog.ui:553
 #, kde-format
 msgid "Enable splash screen"
-msgstr ""
+msgstr "启用欢迎画面"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox2)
 #: settingsdialog.ui:581
 #, kde-format
 msgid "Rounding"
-msgstr ""
+msgstr "舍入"
 
 #. i18n: ectx: property (text), widget (QRadioButton, radioButtonOfficialRules)
 #: settingsdialog.ui:587
@@ -848,28 +848,28 @@ msgstr ""
 #: settingsdialog.ui:611
 #, kde-format
 msgid "Reference currency, rates origin"
-msgstr ""
+msgstr "参考货币，汇率来源"
 
 #. i18n: ectx: property (text), widget (QRadioButton, radioButtonEuroFixed)
 #: settingsdialog.ui:617
 #, kde-format
 msgid "Euro, no ne&twork access (fixed rates only)"
-msgstr ""
+msgstr "欧元，不联网（仅限固定汇率）(&t)"
 
 #. i18n: ectx: property (text), widget (QRadioButton, radioButtonEuroECB)
 #: settingsdialog.ui:627
 #, kde-format
 msgid "E&uro, European Central Bank"
-msgstr ""
+msgstr "欧元，欧洲央行(&u)"
 
 #. i18n: ectx: property (text), widget (QRadioButton, radioButtonEuroTG)
 #: settingsdialog.ui:637
 #, kde-format
 msgid "Euro, Time &Genie"
-msgstr ""
+msgstr "欧元，Time Genie(&G)"
 
 #. i18n: ectx: property (text), widget (QLabel, defaultCurrencyText)
 #: settingsdialog.ui:649
 #, kde-format
 msgid "Default currency"
-msgstr ""
+msgstr "默认货币"

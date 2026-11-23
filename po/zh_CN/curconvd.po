@@ -40,12 +40,12 @@ msgstr "curconvd: 停止等待 D-Bus 请求"
 #: main.cpp:29
 #, kde-format
 msgid "CurConvD"
-msgstr ""
+msgstr "CurConvD"
 
 #: main.cpp:29
 #, kde-format
 msgid "A currency converter daemon"
-msgstr ""
+msgstr "汇率换算守护进程"
 
 #: main.cpp:30
 #, kde-format
@@ -60,6 +60,10 @@ msgid ""
 "Time Genie exchange rates courtesy of <a href='http://www.timegenie.com/' "
 "title='foreign exchange rates courtesy of Time Genie'>Time Genie</a>\n"
 msgstr ""
+"作者 Éric Bischoff <bischoff@kde.org>\n"
+"\n"
+"Time Genie 汇率由 <a href='http://www.timegenie.com/' title='foreign "
+"exchange rates courtesy of Time Genie'>Time Genie</a> 提供\n"
 
 #: main.cpp:32
 #, kde-format
@@ -69,4 +73,4 @@ msgstr "Éric Bischoff"
 #: main.cpp:32
 #, kde-format
 msgid "Design and implementation"
-msgstr ""
+msgstr "设计与实现"
