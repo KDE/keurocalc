@@ -26,6 +26,7 @@
   <name xml:lang="it">curconvd</name>
   <name xml:lang="ka">curconvd</name>
   <name xml:lang="ko">curconvd</name>
+  <name xml:lang="lv">curconvd</name>
   <name xml:lang="nl">curconvd</name>
   <name xml:lang="nn">curconvd</name>
   <name xml:lang="pl">curconvd</name>
@@ -64,6 +65,7 @@
   <summary xml:lang="it">Servizio di conversione valuta</summary>
   <summary xml:lang="ka">ვალუტის კონვერტაციის სერვისი</summary>
   <summary xml:lang="ko">환전 서비스</summary>
+  <summary xml:lang="lv">Valūtu konvertēšanas pakalpojums</summary>
   <summary xml:lang="nl">Service valutaconversie</summary>
   <summary xml:lang="nn">Valutaomrekningsteneste</summary>
   <summary xml:lang="pl">Usługa przeliczania waluty</summary>
@@ -106,6 +108,7 @@
     <p xml:lang="it">curconvd è un servizio D-Bus per la conversione tra valute.</p>
     <p xml:lang="ka">curconvd არის D-Bus სერვისი ვალუტას შორის გარდაქმნისთვის.</p>
     <p xml:lang="ko">curconvd는 통화 환전 D-Bus 서비스입니다.</p>
+    <p xml:lang="lv">curconvd ir D-Bus pakalpojums konvertēšanai starp valūtām.</p>
     <p xml:lang="nl">curconvd is een D-Bus service voor converteren tussen valuta.</p>
     <p xml:lang="nn">Ei D-Bus-teneste for å rekna om valuta.</p>
     <p xml:lang="pl">curconvd jest usługą D-Bus do przeliczania pomiędzy walutami.</p>
