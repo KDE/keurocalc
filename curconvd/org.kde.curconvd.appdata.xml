@@ -37,6 +37,10 @@
   <name xml:lang="sa">curconvd</name>
   <name xml:lang="sk">curconvd</name>
   <name xml:lang="sl">curconvd</name>
+  <name xml:lang="sr">Валконв</name>
+  <name xml:lang="sr-Latn">Valkonv</name>
+  <name xml:lang="sr-ijekavian">Валконв</name>
+  <name xml:lang="sr-ijekavianlatin">Valkonv</name>
   <name xml:lang="sv">curconvd</name>
   <name xml:lang="tr">curconvd</name>
   <name xml:lang="uk">curconvd</name>
@@ -76,6 +80,10 @@
   <summary xml:lang="sa">मुद्रारूपान्तरणसेवा</summary>
   <summary xml:lang="sk">Služba konverzie mien</summary>
   <summary xml:lang="sl">Storitev pretvorbe valut</summary>
+  <summary xml:lang="sr">Сервис за претварање валута</summary>
+  <summary xml:lang="sr-Latn">Servis za pretvaranje valuta</summary>
+  <summary xml:lang="sr-ijekavian">Сервис за претварање валута</summary>
+  <summary xml:lang="sr-ijekavianlatin">Servis za pretvaranje valuta</summary>
   <summary xml:lang="sv">Valutakonverteringstjänst</summary>
   <summary xml:lang="tr">Para birimi dönüştürme hizmeti</summary>
   <summary xml:lang="ug">پۇل ئالماشتۇرۇش مۇلازىمىتى</summary>
@@ -119,6 +127,10 @@
     <p xml:lang="sa">curconvd मुद्राणां मध्ये परिवर्तनार्थं D-Bus सेवा अस्ति ।</p>
     <p xml:lang="sk">curconvd je služba založená na D-Bus na konverziu mien.</p>
     <p xml:lang="sl">curconvd je storitev D-Bus za pretvorbo med valutami.</p>
+    <p xml:lang="sr">Валконв је д‑бус сервис за претварање валута.</p>
+    <p xml:lang="sr-Latn">Valkonv je D‑Bus servis za pretvaranje valuta.</p>
+    <p xml:lang="sr-ijekavian">Валконв је д‑бус сервис за претварање валута.</p>
+    <p xml:lang="sr-ijekavianlatin">Valkonv je D‑Bus servis za pretvaranje valuta.</p>
     <p xml:lang="sv">curconvd är en D-Bus tjänst för att konvertera mellan valutor.</p>
     <p xml:lang="tr">curconvd, para birimleri arasında dönüştürme yapmak için bir D-Bus hizmetidir.</p>
     <p xml:lang="uk">curconvd — служба D-Bus для перетворення між валютами.</p>

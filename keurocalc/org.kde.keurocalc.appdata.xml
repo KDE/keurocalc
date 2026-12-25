@@ -37,6 +37,10 @@
   <name xml:lang="sa">केयूरोकैल्क</name>
   <name xml:lang="sk">KEuroCalc</name>
   <name xml:lang="sl">KEuroCalc</name>
+  <name xml:lang="sr">K‑еврокалк</name>
+  <name xml:lang="sr-Latn">KEuroCalc</name>
+  <name xml:lang="sr-ijekavian">K‑еврокалк</name>
+  <name xml:lang="sr-ijekavianlatin">KEuroCalc</name>
   <name xml:lang="sv">Keurocalc</name>
   <name xml:lang="tr">K Para Babası</name>
   <name xml:lang="uk">KEuroCalc</name>
@@ -76,6 +80,10 @@
   <summary xml:lang="sa">मुद्रा परिवर्तकः गणकः च</summary>
   <summary xml:lang="sk">Cenový prevodník a kalkulačka</summary>
   <summary xml:lang="sl">Pretvornik valut in kalkulator</summary>
+  <summary xml:lang="sr">Претварач валута и калкулатор</summary>
+  <summary xml:lang="sr-Latn">Pretvarač valuta i kalkulator</summary>
+  <summary xml:lang="sr-ijekavian">Претварач валута и калкулатор</summary>
+  <summary xml:lang="sr-ijekavianlatin">Pretvarač valuta i kalkulator</summary>
   <summary xml:lang="sv">Valutakonverterare och räknare</summary>
   <summary xml:lang="tr">Para Birimi Dönüştürücüsü ve Hesaplayıcısı</summary>
   <summary xml:lang="uk">Інструмент для обчислення вартості грошових сум у різних валютах і калькулятор</summary>
@@ -118,6 +126,10 @@
     <p xml:lang="sa">KEuroCalc एकः सार्वभौमिकः मुद्रापरिवर्तकः गणकः च अस्ति ।</p>
     <p xml:lang="sk">KEuroCalc je univerzálny konvertor mien a kalkulačka.</p>
     <p xml:lang="sl">KEuroCalc je univerzalni pretvornik valut in kalkulator.</p>
+    <p xml:lang="sr">K‑еврокалк је универзални претварач валута и калкулатор.</p>
+    <p xml:lang="sr-Latn">KEuroCalc je univerzalni pretvarač valuta i kalkulator.</p>
+    <p xml:lang="sr-ijekavian">K‑еврокалк је универзални претварач валута и калкулатор.</p>
+    <p xml:lang="sr-ijekavianlatin">KEuroCalc je univerzalni pretvarač valuta i kalkulator.</p>
     <p xml:lang="sv">Keurocalc är en universell valutakonverterare och räknare.</p>
     <p xml:lang="tr">K Para Babası, genel bir para birimi dönüştürücüsü ve hesaplayıcısıdır.</p>
     <p xml:lang="uk">KEuroCalc — це універсальний інструмент для обчислення вартості грошових сум у різних валютах і калькулятор.</p>
@@ -177,6 +189,10 @@
   <developer_name xml:lang="sa">केडीई समुदायः</developer_name>
   <developer_name xml:lang="sk">KDE komunita</developer_name>
   <developer_name xml:lang="sl">Skupnost KDE</developer_name>
+  <developer_name xml:lang="sr">заједница КДЕ‑а</developer_name>
+  <developer_name xml:lang="sr-Latn">zajednica KDE‑a</developer_name>
+  <developer_name xml:lang="sr-ijekavian">заједница КДЕ‑а</developer_name>
+  <developer_name xml:lang="sr-ijekavianlatin">zajednica KDE‑a</developer_name>
   <developer_name xml:lang="sv">KDE-gemenskapen</developer_name>
   <developer_name xml:lang="tr">KDE Topluluğu</developer_name>
   <developer_name xml:lang="ug">KDE جامائىتى</developer_name>
