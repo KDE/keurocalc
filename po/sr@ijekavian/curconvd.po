@@ -1,13 +1,14 @@
 # Translation of curconvd.po into Serbian.
 # Slobodan Simic <slsimic@gmail.com>, 2009, 2010.
 # Chusslove Illich <caslav.ilic@gmx.net>, 2010, 2011, 2012, 2014, 2015, 2017.
+# Nemanja Hiršl <nemhirsl@gmail.com>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: curconvd\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:55+0000\n"
-"PO-Revision-Date: 2017-09-28 17:57+0200\n"
-"Last-Translator: Chusslove Illich <caslav.ilic@gmx.net>\n"
+"PO-Revision-Date: 2026-12-24 10:00+0100\n"
+"Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
 "Language: sr@ijekavian\n"
 "MIME-Version: 1.0\n"
@@ -23,22 +24,22 @@ msgstr ""
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
 msgid "Your names"
-msgstr "Слободан Симић"
+msgstr "Слободан Симић,Немања Хиршл"
 
 #, kde-format
 msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
-msgstr "slsimic@gmail.com"
+msgstr "slsimic@gmail.com,nemhirsl@gmail.com"
 
 #: converter.cpp:37
 #, kde-format
 msgid "curconvd: waiting for D-Bus requests"
-msgstr "Валконв: чекам на д‑бус захтеве"
+msgstr "Валконв: чекам на д‑бус захтјеве"
 
 #: converter.cpp:46
 #, kde-format
 msgid "curconvd: stopped waiting for D-Bus requests"
-msgstr "Валконв: обустављено чекање на д‑бус захтеве"
+msgstr "Валконв: обустављено чекање на д‑бус захтјеве"
 
 #: main.cpp:29
 #, kde-format
@@ -51,26 +52,20 @@ msgid "A currency converter daemon"
 msgstr "Демон за конверзију валута"
 
 #: main.cpp:30
-#, fuzzy, kde-format
-#| msgid "(c) 2006-2015, the curconvd developers"
+#, kde-format
 msgid "(c) 2006-2022, the curconvd developers"
-msgstr "© 2006–2015, програмери Валконва"
+msgstr "© 2006–2022, програмери Валконва"
 
 #: main.cpp:30
-#, fuzzy, kde-format
-#| msgid ""
-#| "A program by Éric Bischoff <ebischoff@nerim.net>\n"
-#| "\n"
-#| "Time Genie exchange rates courtesy of <a href='http://www.timegenie.com/' "
-#| "title='foreign exchange rates courtesy of Time Genie'>Time Genie</a>\n"
+#, kde-format
 msgid ""
 "A program by Éric Bischoff <bischoff@kde.org>\n"
 "\n"
 "Time Genie exchange rates courtesy of <a href='http://www.timegenie.com/' "
 "title='foreign exchange rates courtesy of Time Genie'>Time Genie</a>\n"
 msgstr ""
-"Програм Ерика Бишофа &lt;<a href=\"mailto:ebischoff@nerim.net"
-"\">ebischoff@nerim.net</a>&gt;\n"
+"Програм Ерика Бишофа &lt;<a href=\"mailto:bischoff@kde.org\">bischoff@kde."
+"org</a>&gt;\n"
 "\n"
 "Курсну листу добијамо љубазношћу <a href='http://www.timegenie.com/'>Тајм "
 "џинија</a>\n"
@@ -84,6 +79,3 @@ msgstr "Ерик Бишоф"
 #, kde-format
 msgid "Design and implementation"
 msgstr "Дизајн и изведба"
-
-#~ msgid "Time Genie exchange rates courtesy of Time Genie"
-#~ msgstr "Курсна листа љубазношћу Тајм џинија"

@@ -1,13 +1,14 @@
 # Translation of keurocalc.po into Serbian.
 # Slobodan Simic <slsimic@gmail.com>, 2009.
 # Chusslove Illich <caslav.ilic@gmx.net>, 2010, 2011, 2012, 2014, 2015, 2017.
+# Nemanja Hiršl <nemhirsl@gmail.com>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: keurocalc\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-09-11 00:50+0000\n"
-"PO-Revision-Date: 2017-09-28 17:57+0200\n"
-"Last-Translator: Chusslove Illich <caslav.ilic@gmx.net>\n"
+"PO-Revision-Date: 2026-12-24 10:00+0100\n"
+"Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
 "Language: sr@latin\n"
 "MIME-Version: 1.0\n"
@@ -53,7 +54,7 @@ msgstr "dolar (Australija)"
 #. i18n: file: ../currencies/currencies.xml
 #, kde-format
 msgid "Barbados dollar"
-msgstr "dolar (Kanada)"
+msgstr "dolar (Barbados)"
 
 #. i18n: file: ../currencies/currencies.xml
 #, kde-format
@@ -605,10 +606,9 @@ msgstr "Oduzmi"
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, MMinusButton)
 #: calculator.ui:2339
-#, fuzzy, kde-format
-#| msgid "Substract from memory"
+#, kde-format
 msgid "Subtract from memory"
-msgstr "Oduzmi iz memorije"
+msgstr "Oduzmi od memorije"
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, HelpButton)
 #: calculator.ui:2361
@@ -710,10 +710,9 @@ msgid "Not loaded"
 msgstr "Nije učitano"
 
 #: main.cpp:33
-#, fuzzy, kde-format
-#| msgid "(c) 2001-2015, the KEuroCalc developers"
+#, kde-format
 msgid "(c) 2001-2022, the KEuroCalc developers"
-msgstr "© 2001-2015, programeri KEuroCalca"
+msgstr "© 2001–2022, programeri KEuroCalca"
 
 #: main.cpp:34
 #, kde-format
@@ -726,15 +725,7 @@ msgid "KEuroCalc"
 msgstr "KEuroCalc"
 
 #: main.cpp:36
-#, fuzzy, kde-format
-#| msgid ""
-#| "A program by Éric Bischoff <ebischoff@nerim.net>\n"
-#| "\n"
-#| "This program is dedicated to all who know that money does not justify "
-#| "anything.\n"
-#| "\n"
-#| "Time Genie exchange rates courtesy of <a href='http://www.timegenie.com/' "
-#| "title='foreign exchange rates courtesy of Time Genie'>Time Genie</a>\n"
+#, kde-format
 msgid ""
 "A program by Éric Bischoff <bischoff@kde.org>\n"
 "\n"
@@ -744,8 +735,8 @@ msgid ""
 "Time Genie exchange rates courtesy of <a href='http://www.timegenie.com/' "
 "title='foreign exchange rates courtesy of Time Genie'>Time Genie</a>\n"
 msgstr ""
-"Program Erika Bišofa &lt;<a href=\"mailto:ebischoff@nerim.net"
-"\">ebischoff@nerim.net</a>&gt;\n"
+"Program Erika Bišofa &lt;<a href=\"mailto:bischoff@kde.org\">bischoff@kde."
+"org</a>&gt;\n"
 "\n"
 "Ovaj program je posvećen svima koji znaju da novac ne opravdava sve.\n"
 "\n"
@@ -796,13 +787,13 @@ msgstr "Grafička obrada"
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
 msgid "Your names"
-msgstr "Slobodan Simić,Časlav Ilić"
+msgstr "Slobodan Simić,Časlav Ilić,Nemanja Hiršl"
 
 #: main.cpp:44
 #, kde-format
 msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
-msgstr "slsimic@gmail.com,caslav.ilic@gmx.net"
+msgstr "slsimic@gmail.com,caslav.ilic@gmx.net,nemhirsl@gmail.com"
 
 #. i18n: ectx: property (windowTitle), widget (QDialog, SettingsDialog)
 #: settingsdialog.ui:14
@@ -848,15 +839,13 @@ msgstr "Zaokruživanje"
 
 #. i18n: ectx: property (text), widget (QRadioButton, radioButtonOfficialRules)
 #: settingsdialog.ui:587
-#, fuzzy, kde-format
-#| msgid "Official roundin&g rules"
+#, kde-format
 msgid "Offic&ial rounding rules"
 msgstr "&Zvanična pravila zaokruživanja"
 
 #. i18n: ectx: property (text), widget (QRadioButton, radioButtonSmallestCoin)
 #: settingsdialog.ui:594
-#, fuzzy, kde-format
-#| msgid "&Smallest coin method"
+#, kde-format
 msgid "Smallest coin &method"
 msgstr "Metod &najmanjeg novčića"
 
@@ -880,8 +869,7 @@ msgstr "Evro, bez &mrežnog pristupa (fiksni kurs)"
 
 #. i18n: ectx: property (text), widget (QRadioButton, radioButtonEuroECB)
 #: settingsdialog.ui:627
-#, fuzzy, kde-format
-#| msgid "Euro, European Central &Bank"
+#, kde-format
 msgid "E&uro, European Central Bank"
 msgstr "Evro, &Evropska centralna banka"
 
