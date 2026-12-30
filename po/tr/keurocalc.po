@@ -12,7 +12,7 @@ msgstr ""
 "Project-Id-Version: extragear-utils-kde4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-09-11 00:50+0000\n"
-"PO-Revision-Date: 2026-11-23 17:58+0300\n"
+"PO-Revision-Date: 2026-12-30 00:25+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -20,7 +20,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.08.2\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #. i18n: file: ../currencies/currencies.xml
 #, kde-format
@@ -40,7 +40,7 @@ msgstr "Angola Kvanzası"
 #. i18n: file: ../currencies/currencies.xml
 #, kde-format
 msgid "Argentina peso"
-msgstr "Arjanti Pesosu"
+msgstr "Arjantin Pezosu"
 
 #. i18n: file: ../currencies/currencies.xml
 #, kde-format
@@ -105,7 +105,7 @@ msgstr "İsviçre Frangı"
 #. i18n: file: ../currencies/currencies.xml
 #, kde-format
 msgid "Chile peso"
-msgstr "Şişi Pezosu"
+msgstr "Şili Pezosu"
 
 #. i18n: file: ../currencies/currencies.xml
 #, kde-format
@@ -115,7 +115,7 @@ msgstr "Çin Yuanı"
 #. i18n: file: ../currencies/currencies.xml
 #, kde-format
 msgid "Cape Verde escudo"
-msgstr "Cape Verde Eskudosu"
+msgstr "Yeşil Burun Eskudosu"
 
 #. i18n: file: ../currencies/currencies.xml
 #, kde-format
@@ -175,7 +175,7 @@ msgstr "Fiji Doları"
 #. i18n: file: ../currencies/currencies.xml
 #, kde-format
 msgid "French franc"
-msgstr "Fransız Frankı"
+msgstr "Fransız Frangı"
 
 #. i18n: file: ../currencies/currencies.xml
 #, kde-format
@@ -275,7 +275,7 @@ msgstr "Kuveyt Dinarı"
 #. i18n: file: ../currencies/currencies.xml
 #, kde-format
 msgid "Cayman Islands dollar"
-msgstr "Seyman Adaları Doları"
+msgstr "Cayman Adaları Doları"
 
 #. i18n: file: ../currencies/currencies.xml
 #, kde-format
@@ -290,12 +290,12 @@ msgstr "Sri Lanka Rupisi"
 #. i18n: file: ../currencies/currencies.xml
 #, kde-format
 msgid "Lituanian litas"
-msgstr "Litvanya Latı"
+msgstr "Litvanya Litası"
 
 #. i18n: file: ../currencies/currencies.xml
 #, kde-format
 msgid "Luxembourg franc"
-msgstr "Lüksemburg Frankı"
+msgstr "Lüksemburg Frangı"
 
 #. i18n: file: ../currencies/currencies.xml
 #, kde-format
@@ -530,7 +530,7 @@ msgstr "Son girdi basamağını düzelt"
 #: calculator.ui:1968
 #, kde-format
 msgid "Enter value expressed in reference currency"
-msgstr "Kaynak para birimi türünden bir değer girin"
+msgstr "Referans para birimi türünden bir değer girin"
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, SlashButton)
 #: calculator.ui:1990
@@ -753,7 +753,7 @@ msgstr "Éric Bischoff"
 #: main.cpp:38
 #, kde-format
 msgid "Design and implementation"
-msgstr "Tasarım ve Uyarlama"
+msgstr "Tasarım ve gerçekleme"
 
 #: main.cpp:39
 #, kde-format
@@ -807,13 +807,13 @@ msgstr "Ayarlar"
 #: settingsdialog.ui:27
 #, kde-format
 msgid "Look and feel"
-msgstr "Görünüm"
+msgstr "Görünüş ve davranış"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel1)
 #: settingsdialog.ui:35
 #, kde-format
 msgid "Display color"
-msgstr "Görünüm rengi"
+msgstr "Görüntü alanı rengi"
 
 #. i18n: ectx: property (text), widget (QLabel, displayColorResult)
 #: settingsdialog.ui:510
@@ -861,7 +861,7 @@ msgstr "&Yuvarlama yok"
 #: settingsdialog.ui:611
 #, kde-format
 msgid "Reference currency, rates origin"
-msgstr "Kaynak para birimi, oranlama kaynağı"
+msgstr "Referans para birimi, oranların kaynağı"
 
 #. i18n: ectx: property (text), widget (QRadioButton, radioButtonEuroFixed)
 #: settingsdialog.ui:617
@@ -879,7 +879,7 @@ msgstr "Avro, Avrupa Merkez &Bankası"
 #: settingsdialog.ui:637
 #, kde-format
 msgid "Euro, Time &Genie"
-msgstr "Avro, Zaman &Cin"
+msgstr "Avro, Time &Genie"
 
 #. i18n: ectx: property (text), widget (QLabel, defaultCurrencyText)
 #: settingsdialog.ui:649
